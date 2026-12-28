@@ -1,0 +1,9 @@
+{
+  "name": "palabre-reseau",
+  "main": "index.js",
+  "compatibility_date": "2026-06-01",
+  "workers_dev": true,
+  "vars": { "SITE": "https://letueurdu2444-cell.github.io/palabre/" },
+  "durable_objects": { "bindings": [{ "name": "ANNUAIRE", "class_name": "Annuaire" }, { "name": "SALLE", "class_name": "Salle" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Annuaire", "Salle"] }]
+}
